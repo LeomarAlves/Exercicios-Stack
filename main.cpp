@@ -27,6 +27,7 @@ string converteDecimalBinario(int decimal) {
 int main () {
 
     cout << converteDecimalBinario(125) << endl;
+    cout << converteDecimalBinario(100) << endl;
     cout << converteDecimalBinario(37) << endl;
     cout << converteDecimalBinario(25) << endl;
     cout << converteDecimalBinario(15) << endl;
